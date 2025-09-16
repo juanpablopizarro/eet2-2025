@@ -25,7 +25,7 @@ El objetivo es **crear diagramas claros y completos** que expliquen la **arquite
 ---
 
 ## 📂 Estructura Sugerida del Repositorio  
-
+```
 ├── README.md # Este archivo, con descripción y guías.
 ├── diagramas/
 │ ├── diagrama_bloques.png
@@ -33,7 +33,7 @@ El objetivo es **crear diagramas claros y completos** que expliquen la **arquite
 │ └── editable.drawio
 └── docs/
 └── notas_adicionales.md
-
+```
 ---
 
 ## ✅ Criterios de Evaluación  
